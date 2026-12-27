@@ -1,10 +1,10 @@
-# 📓 MyNotebook - Personal Digital Notebook (Notion-Inspired)
+#  MyNotebook - Personal Digital Notebook (Notion-Inspired)
 
 Aplikasi web catatan digital pribadi yang minimalis, modern, dan elegan ala **Notion**, dibangun secara murni menggunakan **PHP Native** dan **MySQL PDO Prepared Statements**.
 
 ---
 
-## 🌟 Fitur Utama
+##  Fitur Utama
 1. **Notion-Inspired UI/UX**:
    - Palet warna hangat & bersih (dominasi `#ffffff`, `#fbfbfa`, `#37352f`).
    - Sidebar navigasi collapsible dengan hitungan catatan real-time per kategori.
@@ -35,7 +35,7 @@ Aplikasi web catatan digital pribadi yang minimalis, modern, dan elegan ala **No
 
 ---
 
-## 📁 Struktur Direktori
+##  Struktur Direktori
 ```text
 mynotebook/
 ├── actions/
@@ -67,7 +67,7 @@ mynotebook/
 
 ---
 
-## 🚀 Panduan Instalasi Lokal
+##  Panduan Instalasi Lokal
 
 ### A. Menggunakan Laragon (Sangat Direkomendasikan)
 1. Salin folder `mynotebook` ke direktori root web Laragon:
@@ -88,7 +88,7 @@ mynotebook/
 
 ---
 
-## 🔒 Konfigurasi Database (Jika Diperlukan)
+##  Konfigurasi Database (Jika Diperlukan)
 File konfigurasi berada di `config/database.php`:
 ```php
 define('DB_HOST', 'localhost');
